@@ -758,6 +758,9 @@ export function logBlockingStart(
               track: currentTrack,
               trackGroup: LANES_TRACK_GROUP,
               color,
+              ...(label === 'Cascading Update'
+                ? {rnIssueLevel: 'warning'}
+                : {}),
             },
           },
         };
